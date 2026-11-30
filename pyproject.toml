@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "numpy"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ProgBar2077"
+version = "0.0.0"
+dependencies = ["numpy"]
+
+description = "2077-style progress bar."
+keywords = ["C-API", "template"]
+authors = [{name = "Rui Luo", email = "Rui.1002@proton.me"}]
+
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/rui-luo1002/ProgBar2077"
+Examples = "https://github.com/rui-luo1002/ProgBar2077/tree/main/example"
