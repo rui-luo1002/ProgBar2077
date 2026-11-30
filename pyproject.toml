@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ProgBar2077"
-version = "0.0.0"
-dependencies = ["numpy"]
+version = "0.0.1"
+dependencies = []
 
 description = "2077-style progress bar."
 keywords = ["C-API", "template"]
