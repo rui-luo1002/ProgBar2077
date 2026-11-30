@@ -1,14 +1,14 @@
 [build-system]
-requires = ["setuptools", "numpy"]
+requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "ProgBar2077"
-version = "0.0.1"
+version = "0.0.2"
 dependencies = []
 
 description = "2077-style progress bar."
-keywords = ["C-API", "template"]
+keywords = ["2077"]
 authors = [{name = "Rui Luo", email = "Rui.1002@proton.me"}]
 
 license = "MIT"
